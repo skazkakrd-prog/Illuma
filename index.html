@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PROЭффекты — профессиональный свет и спецэффекты на свадьбу | Краснодар</title>
+<meta name="description" content="Свет, тяжёлый дым, холодные фонтаны и конфетти на свадьбу в Краснодаре. Готовые пакеты с ценами, согласование с площадкой, безопасность. Заявка за 2 минуты.">
+<style>
+:root{
+  --bg:#0d0f14; --bg2:#141824; --card:#1a1f2e; --card2:#202639;
+  --gold:#e8b45a; --gold2:#f5d78e; --text:#eef1f8; --muted:#9aa3b8;
+  --line:#2a3146; --accent:#e8535a;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+img{max-width:100%;display:block}
+a{color:var(--gold);text-decoration:none}
+.container{max-width:1140px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+h2{font-size:clamp(26px,4vw,38px);margin-bottom:16px;letter-spacing:-.5px}
+.sub{color:var(--muted);max-width:640px;margin-bottom:40px}
+.badge{display:inline-block;background:rgba(232,180,90,.12);color:var(--gold);border:1px solid rgba(232,180,90,.35);padding:5px 14px;border-radius:20px;font-size:13px;margin-bottom:16px}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--gold),#d69c3e);color:#1a1206;font-weight:700;padding:14px 30px;border-radius:10px;border:none;font-size:16px;cursor:pointer;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(232,180,90,.3)}
+.btn-outline{background:transparent;color:var(--text);border:1px solid var(--line)}
+.btn-outline:hover{border-color:var(--gold);color:var(--gold);box-shadow:none}
+
+/* header */
+header{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(13,15,20,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{font-weight:800;font-size:20px;color:var(--text)}
+.logo span{color:var(--gold)}
+.nav-links{display:flex;gap:26px;list-style:none}
+.nav-links a{color:var(--muted);font-size:15px;transition:.2s}
+.nav-links a:hover{color:var(--gold)}
+.nav-cta{background:var(--gold);color:#1a1206;padding:9px 20px;border-radius:8px;font-weight:700;font-size:14px}
+.burger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:8px}
+.burger span{width:24px;height:2px;background:var(--text);border-radius:2px}
+.mobile-menu{display:none;position:fixed;top:64px;left:0;right:0;background:var(--bg2);border-bottom:1px solid var(--line);padding:20px;z-index:99}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:block;padding:12px 0;color:var(--text);border-bottom:1px solid var(--line)}
+
+/* hero */
+.hero{padding:150px 0 80px;background:radial-gradient(ellipse 80% 60% at 70% 10%,rgba(232,180,90,.14),transparent),radial-gradient(ellipse 60% 50% at 15% 90%,rgba(232,83,90,.08),transparent),var(--bg)}
+.hero h1{font-size:clamp(32px,5.5vw,56px);line-height:1.15;letter-spacing:-1px;margin-bottom:20px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p{color:var(--muted);font-size:19px;max-width:560px;margin-bottom:34px}
+.hero-stats{display:flex;gap:40px;margin-top:50px;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:32px;color:var(--gold)}
+.hero-stats div span{color:var(--muted);font-size:14px}
+
+/* pains */
+.pains{background:var(--bg2)}
+.pain-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pain{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px}
+.pain b{display:block;color:var(--accent);margin-bottom:8px;font-size:16px}
+.pain p{color:var(--muted);font-size:15px}
+.pain .fix{color:var(--gold);font-weight:600;margin-top:10px;display:block;font-size:14px}
+
+/* packages */
+.pkg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
+.pkg{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px;display:flex;flex-direction:column;position:relative}
+.pkg.popular{border-color:var(--gold);transform:scale(1.03)}
+.pkg .tag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--gold);color:#1a1206;font-size:12px;font-weight:800;padding:5px 14px;border-radius:20px;white-space:nowrap}
+.pkg h3{font-size:20px;margin-bottom:6px}
+.pkg .price{font-size:34px;font-weight:800;color:var(--gold);margin:12px 0 4px}
+.pkg .price small{font-size:14px;color:var(--muted);font-weight:400}
+.pkg ul{list-style:none;margin:18px 0;flex:1}
+.pkg li{padding:7px 0;border-bottom:1px dashed var(--line);color:var(--muted);font-size:15px}
+.pkg li::before{content:"✓ ";color:var(--gold);font-weight:700}
+.pkg .btn{width:100%;text-align:center}
+
+/* effects */
+.fx-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.fx{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px;transition:.2s}
+.fx:hover{border-color:var(--gold);transform:translateY(-3px)}
+.fx .ico{font-size:34px;margin-bottom:12px}
+.fx h3{font-size:18px;margin-bottom:8px}
+.fx p{color:var(--muted);font-size:14px}
+.fx .from{color:var(--gold);font-weight:700;font-size:14px;margin-top:12px;display:block}
+
+/* safety */
+.safe-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.safe{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:22px}
+.safe b{color:var(--gold);display:block;margin-bottom:6px;font-size:15px}
+.safe p{color:var(--muted);font-size:13.5px}
+
+/* reviews */
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.rev{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px}
+.rev .who{color:var(--gold);font-size:13px;font-weight:700;margin-bottom:10px}
+.rev p{color:var(--muted);font-size:15px;font-style:italic}
+
+/* faq */
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.faq summary{padding:18px 22px;cursor:pointer;font-weight:600;list-style:none;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:22px;color:var(--gold);font-size:22px}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding:0 22px 18px;color:var(--muted);font-size:15px}
+
+/* quiz */
+#quiz-section{background:var(--bg2)}
+.quiz{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:36px;max-width:640px;margin:0 auto}
+.qbar{height:6px;background:var(--line);border-radius:4px;margin-bottom:26px;overflow:hidden}
+.qbar div{height:100%;background:var(--gold);width:14%;border-radius:4px;transition:.3s}
+.qstep{display:none}
+.qstep.active{display:block}
+.qstep h3{margin-bottom:18px;font-size:20px}
+.qopt{display:block;background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin-bottom:10px;cursor:pointer;transition:.2s;color:var(--text)}
+.qopt:hover{border-color:var(--gold)}
+.qopt input{margin-right:10px;accent-color:var(--gold)}
+.qnav{display:flex;gap:12px;margin-top:20px}
+.qnav button{flex:1;padding:13px;border-radius:10px;border:none;cursor:pointer;font-weight:700;font-size:15px}
+.qnext{background:var(--gold);color:#1a1206}
+.qback{background:var(--card2);color:var(--muted)}
+.qresult textarea{width:100%;background:var(--card2);border:1px solid var(--line);border-radius:10px;color:var(--text);padding:14px;min-height:90px;font-family:inherit;font-size:15px;margin:14px 0}
+
+/* telegram button */
+.tg-float{position:fixed;bottom:24px;right:24px;z-index:100;background:#2aabee;color:#fff;border-radius:50%;width:58px;height:58px;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(42,171,238,.4);transition:.2s}
+.tg-float:hover{transform:scale(1.08)}
+.tg-float svg{width:28px;height:28px;fill:#fff}
+
+footer{border-top:1px solid var(--line);padding:40px 0;color:var(--muted);font-size:14px}
+footer .container{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+
+@media(max-width:900px){
+  .pain-grid,.fx-grid,.rev-grid,.safe-grid{grid-template-columns:1fr 1fr}
+  .pkg-grid{grid-template-columns:1fr}
+  .pkg.popular{transform:none}
+}
+@media(max-width:640px){
+  .nav-links,.nav-cta{display:none}
+  .burger{display:flex}
+  .pain-grid,.fx-grid,.rev-grid,.safe-grid{grid-template-columns:1fr}
+  section{padding:52px 0}
+  .hero{padding:120px 0 60px}
+  .quiz{padding:24px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <div class="logo">СВЕТ&amp;<span>ЭФФЕКТЫ</span>.PRO</div>
+    <ul class="nav-links">
+      <li><a href="#packages">Пакеты</a></li>
+      <li><a href="#effects">Спецэффекты</a></li>
+      <li><a href="#safety">Безопасность</a></li>
+      <li><a href="#reviews">Отзывы</a></li>
+      <li><a href="#faq">Вопросы</a></li>
+    </ul>
+    <a href="#quiz-section" class="nav-cta">Рассчитать смету</a>
+    <button class="burger" onclick="document.getElementById('mm').classList.toggle('open')" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mm">
+    <a href="#packages" onclick="document.getElementById('mm').classList.remove('open')">Пакеты</a>
+    <a href="#effects" onclick="document.getElementById('mm').classList.remove('open')">Спецэффекты</a>
+    <a href="#safety" onclick="document.getElementById('mm').classList.remove('open')">Безопасность</a>
+    <a href="#reviews" onclick="document.getElementById('mm').classList.remove('open')">Отзывы</a>
+    <a href="#quiz-section" onclick="document.getElementById('mm').classList.remove('open')">Рассчитать смету</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <span class="badge">⚡ Краснодар и край · выезд по Югу России</span>
+    <h1>Свет и спецэффекты, которые делают свадьбу <em>незабываемой</em></h1>
+    <p>Тяжёлый дым на первый танец, холодные фонтаны, конфетти и профессиональный свет. Приезжаем за 2 часа, согласуем всё с площадкой, убираем после праздника.</p>
+    <a href="#quiz-section" class="btn">Рассчитать смету за 2 минуты</a>
+    <a href="#packages" class="btn btn-outline" style="margin-left:10px">Смотреть пакеты</a>
+    <div class="hero-stats">
+      <div><strong>300+</strong><span>проведённых мероприятий</span></div>
+      <div><strong>12 лет</strong><span>в событийном продакшене</span></div>
+      <div><strong>0</strong><span>инцидентов с безопасностью</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="pains">
+  <div class="container">
+    <h2>Знакомо? Мы это уже решили</h2>
+    <p class="sub">Больше половины пар боятся заказывать дым и фонтаны — и напрасно.</p>
+    <div class="pain-grid">
+      <div class="pain">
+        <b>«Площадка не разрешает дым и огонь»</b>
+        <p>Мы сами звоним площадке и согласовываем эффекты заранее. Знаем требования почти всех залов Краснодара.</p>
+        <span class="fix">→ Согласование входит в стоимость</span>
+      </div>
+      <div class="pain">
+        <b>«А не испортит ли дым платье и декор?»</b>
+        <p>Работаем холодными фонтанами и тяжёлым дымом без следов: техника сертифицирована, дым оседает и не пачкает.</p>
+        <span class="fix">→ Испытание эффектов до праздника</span>
+      </div>
+      <div class="pain">
+        <b>«Вдруг техника подведёт в самый важный момент?»</b>
+        <p>Резерв каждого ключевого устройства и сменный оператор на связи. Первый танец не сорвётся.</p>
+        <span class="fix">→ Дубли всего критичного оборудования</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="packages">
+  <div class="container">
+    <h2>Пакеты с честными ценами</h2>
+    <p class="sub">Фиксированная стоимость и полный состав пакета — как у нас в договоре, так и здесь. Без «напишите нам для цены».</p>
+    <div class="pkg-grid">
+      <div class="pkg">
+        <h3>Первый танец</h3>
+        <div class="price">25 000 ₽</div>
+        <small>идеален для камерных свадеб до 40 гостей</small>
+        <ul>
+          <li>Тяжёлый дым на первый танец</li>
+          <li>Машина дыма + 1 л жидкости</li>
+          <li>2 тёплых LED-прожектора</li>
+          <li>Оператор на площадке</li>
+          <li>Согласование с площадкой</li>
+        </ul>
+        <a href="#quiz-section" class="btn btn-outline">Хочу этот пакет</a>
+      </div>
+      <div class="pkg popular">
+        <span class="tag">Выбирают чаще всего</span>
+        <h3>Шоу-момент</h3>
+        <div class="price">55 000 ₽</div>
+        <small>самый популярный для банкетов 50–100 гостей</small>
+        <ul>
+          <li>Всё из пакета «Первый танец»</li>
+          <li>8 холодных фонтанов на танцполе</li>
+          <li>Конфетти-пушки на выход молодых</li>
+          <li>Световая заливка зала</li>
+          <li>Дым-машина усиленная</li>
+          <li>2 оператора</li>
+        </ul>
+        <a href="#quiz-section" class="btn">Хочу этот пакет</a>
+      </div>
+      <div class="pkg">
+        <h3>Полный продакшен</h3>
+        <div class="price">от 110 000 ₽</div>
+        <small>под ключ: свет, звук, экран, спецэффекты</small>
+        <ul>
+          <li>Всё из пакета «Шоу-момент»</li>
+          <li>Полный световой комплект зала</li>
+          <li>Звук + микрофоны для ведущего</li>
+          <li>LED-экран или проекция</li>
+          <li>Индивидуальный сценарий эффектов</li>
+          <li>Репетиция перед праздником</li>
+        </ul>
+        <a href="#quiz-section" class="btn btn-outline">Хочу этот пакет</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="effects" class="pains">
+  <div class="container">
+    <h2>Спецэффекты для свадьбы</h2>
+    <p class="sub">Каждый эффект можно заказать отдельно или в составе пакета.</p>
+    <div class="fx-grid">
+      <div class="fx"><div class="ico">🌫️</div><h3>Тяжёлый дым</h3><p>Стелется по полу, не поднимается вверх. Первый танец «на облаке» — эффект, ради которого заказывают 80% проектов.</p><span class="from">от 12 000 ₽</span></div>
+      <div class="fx"><div class="ico">✨</div><h3>Холодные фонтаны</h3><p>Искры до 4 метров без огня и жара. Можно танцевать сквозь них — безопасно для платья и волос.</p><span class="from">от 9 000 ₽ за 4 шт.</span></div>
+      <div class="fx"><div class="ico">🎊</div><h3>Конфетти и ленты</h3><p>Электрические пушки на выход молодых или финал вечера. Металлизированные ленты падают медленно и красиво.</p><span class="from">от 6 000 ₽</span></div>
+      <div class="fx"><div class="ico">💡</div><h3>Световой комплект</h3><p>Головы, заливка, пики на танцпол. Программируем под музыку и тайминг ведущего.</p><span class="from">от 15 000 ₽</span></div>
+      <div class="fx"><div class="ico">🔥</div><h3>Пироэффекты</h3><p>Каскадные фонтаны на сцену и дуги по залу. Только с согласованием площадки — берём на себя.</p><span class="from">от 25 000 ₽</span></div>
+      <div class="fx"><div class="ico">🎬</div><h3>Сценарный продакшен</h3><p>Разрабатываем сценарий эффекта под минуты вечера: тайминг, музыка, репетиция.</p><span class="from">от 10 000 ₽</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="safety">
+  <div class="container">
+    <h2>Безопасность — не опция</h2>
+    <p class="sub">Четыре вещи, которые мы делаем автоматически, а не за доплату.</p>
+    <div class="safe-grid">
+      <div class="safe"><b>📋 Согласование</b><p>Письменное согласие площадки на выбранные эффекты до внесения предоплаты.</p></div>
+      <div class="safe"><b>❄️ Холодное оборудование</b><p>Sparkular и дым-машины без открытого огня. Сертификаты предоставляем.</p></div>
+      <div class="safe"><b>↔️ Зоны безопасности</b><p>Отступы от гостей, декора и тканей. Размечаем до начала банкета.</p></div>
+      <div class="safe"><b>🛟 Резерв</b><p>Дубли ключевых устройств и запас жидкости. Если что-то выходит из строя — моментальная замена.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" class="pains">
+  <div class="container">
+    <h2>Что говорят</h2>
+    <p class="sub">Отзывы от пар и от коллег — ведущих и декораторов, с которыми работаем регулярно.</p>
+    <div class="rev-grid">
+      <div class="rev"><div class="who">Анна и Дмитрий · свадьба, зал «Панорама»</div><p>Тяжёлый дым на первый танец — это было что-то невероятное. Гости до сих пор пересматривают видео. Огромное спасибо за пунктуальность и чистоту после шоу.</p></div>
+      <div class="rev"><div class="who">Ведущий Артём · работаем на площадках города</div><p>С этим подрядчиком спокойно: тайминг точный, свет не мешает камерам, эффекты согласованы с площадкой заранее. Рекомендую всем парам.</p></div>
+      <div class="rev"><div class="who">Екатерина и Сергей · холодные фонтаны</div><p>Боялись, что искры испортят платье — ни одного следа. Фонтаны на финале вечера стали главным фото друзей в соцсетях.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="quiz-section">
+  <div class="container">
+    <h2 style="text-align:center">Рассчитать смету за 2 минуты</h2>
+    <p class="sub" style="text-align:center;margin-left:auto;margin-right:auto">Ответьте на 7 вопросов — соберём предварительную смету и пришлём в Telegram или на почту. Без навязчивых звонков.</p>
+    <div class="quiz">
+      <div class="qbar"><div id="qbarfill"></div></div>
+      <div class="qstep active" data-step="1">
+        <h3>1. Дата свадьбы известна?</h3>
+        <label class="qopt"><input type="radio" name="q1" value="Да, дата известна"> Да, дата известна</label>
+        <label class="qopt"><input type="radio" name="q1" value="Примерно, уточню"> Примерно, уточню</label>
+        <label class="qopt"><input type="radio" name="q1" value="Только ищем площадку"> Только ищем площадку</label>
+      </div>
+      <div class="qstep" data-step="2">
+        <h3>2. Сколько гостей ожидается?</h3>
+        <label class="qopt"><input type="radio" name="q2" value="До 40"> До 40</label>
+        <label class="qopt"><input type="radio" name="q2" value="40–70"> 40–70</label>
+        <label class="qopt"><input type="radio" name="q2" value="70–120"> 70–120</label>
+        <label class="qopt"><input type="radio" name="q2" value="120+"> 120+</label>
+      </div>
+      <div class="qstep" data-step="3">
+        <h3>3. Какая площадка?</h3>
+        <label class="qopt"><input type="radio" name="q3" value="Банкетный зал"> Банкетный зал</label>
+        <label class="qopt"><input type="radio" name="q3" value="Ресторан / кафе"> Ресторан / кафе</label>
+        <label class="qopt"><input type="radio" name="q3" value="Загородная площадка"> Загородная площадка</label>
+        <label class="qopt"><input type="radio" name="q3" value="Ещё не выбрали"> Ещё не выбрали</label>
+      </div>
+      <div class="qstep" data-step="4">
+        <h3>4. Что интересно из эффектов?</h3>
+        <label class="qopt"><input type="checkbox" name="q4" value="Тяжёлый дым"> Тяжёлый дым</label>
+        <label class="qopt"><input type="checkbox" name="q4" value="Холодные фонтаны"> Холодные фонтаны</label>
+        <label class="qopt"><input type="checkbox" name="q4" value="Конфетти"> Конфетти и ленты</label>
+        <label class="qopt"><input type="checkbox" name="q4" value="Свет"> Световой комплект</label>
+        <label class="qopt"><input type="checkbox" name="q4" value="Звук"> Звук</label>
+        <label class="qopt"><input type="checkbox" name="q4" value="Не знаю, посоветуйте"> Не знаю, посоветуйте</label>
+      </div>
+      <div class="qstep" data-step="5">
+        <h3>5. Есть ли у ведущего требования по свету?</h3>
+        <label class="qopt"><input type="radio" name="q5" value="Да, есть райдер"> Да, есть райдер</label>
+        <label class="qopt"><input type="radio" name="q5" value="Наверное, узнаю"> Наверное, узнаю</label>
+        <label class="qopt"><input type="radio" name="q5" value="Нет требований"> Нет требований</label>
+      </div>
+      <div class="qstep" data-step="6">
+        <h3>6. Какой бюджет на свет и эффекты комфортен?</h3>
+        <label class="qopt"><input type="radio" name="q6" value="До 30 000"> До 30 000 ₽</label>
+        <label class="qopt"><input type="radio" name="q6" value="30 000–60 000"> 30 000–60 000 ₽</label>
+        <label class="qopt"><input type="radio" name="q6" value="60 000–120 000"> 60 000–120 000 ₽</label>
+        <label class="qopt"><input type="radio" name="q6" value="Не определён"> Не определён</label>
+      </div>
+      <div class="qstep" data-step="7">
+        <h3>7. Как удобнее получить смету?</h3>
+        <label class="qopt"><input type="radio" name="q7" value="Telegram"> Telegram</label>
+        <label class="qopt"><input type="radio" name="q7" value="WhatsApp"> WhatsApp</label>
+        <label class="qopt"><input type="radio" name="q7" value="Звонок"> Звонок</label>
+      </div>
+      <div class="qstep qresult" data-step="8">
+        <h3>Готово! Остались контакты</h3>
+        <p style="color:var(--muted);font-size:14px">Оставьте контакт — пришлём смету в течение часа в рабочее время.</p>
+        <input type="text" id="qname" placeholder="Как вас зовут?" style="width:100%;background:var(--card2);border:1px solid var(--line);border-radius:10px;color:var(--text);padding:14px;font-size:15px;margin-top:14px">
+        <input type="tel" id="qphone" placeholder="Телефон или @telegram" style="width:100%;background:var(--card2);border:1px solid var(--line);border-radius:10px;color:var(--text);padding:14px;font-size:15px;margin-top:10px">
+        <textarea id="qcomment" placeholder="Комментарий (необязательно): сюжет, моменты, пожелания"></textarea>
+        <button class="btn" style="width:100%" onclick="sendQuiz()">Отправить заявку</button>
+        <p style="color:var(--muted);font-size:12px;margin-top:12px">Нажимая кнопку, вы соглашаетесь с обработкой контактных данных для связи по заявке.</p>
+      </div>
+      <div class="qnav" id="qnav">
+        <button class="qback" onclick="qprev()">Назад</button>
+        <button class="qnext" onclick="qnext()">Далее</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="container">
+    <h2>Частые вопросы</h2>
+    <div class="faq">
+      <details><summary>Дым оставляет следы на платье и декоре?</summary><p>Нет. Мы используем тяжёлый дым на водной основе, который оседает и испаряется без следов. Проверено на сотнях свадеб, включая белые платья и светлый декор.</p></details>
+      <details><summary>Холодные фонтаны действительно безопасны?</summary><p>Да, это не пиротехника, а искры из металлического порошка без жара и пламени. Их можно танцевать сквозь. Все разрешения и сертификаты предоставляем площадке.</p></details>
+      <details><summary>Что если площадка запретит эффекты?</summary><p>Мы согласуем всё до внесения предоплаты. Если площадка отказывает в каком-то эффекте — предложим безопасную альтернативу без потери «вау»-момента.</p></details>
+      <details><summary>Сколько нужно времени на монтаж?</summary><p>Обычно 1,5–2 часа до начала банкета. Согласуем с координатором площадки, приезжаем заранее и убираем оборудование после праздника.</p></details>
+      <details><summary>Работаете за пределами Краснодара?</summary><p>Да, выезжаем по Краснодарскому краю. Дорожные расходы считаем отдельно и фиксируем в смете.</p></details>
+      <details><summary>Можно ли посмотреть видео ваших работ?</summary><p>Конечно — пришлём подборку по запросу в Telegram или на встрече покажем полное портфолио.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div>
+      <div class="logo" style="font-size:16px">СВЕТ&amp;<span>ЭФФЕКТЫ</span>.PRO</div>
+      <p>Профессиональный свет и спецэффекты на свадьбу<br>Краснодар и Краснодарский край</p>
+    </div>
+    <div>
+      <p><a href="tel:+7XXXXXXXXXX">+7 XXX XXX-XX-XX</a><br>
+      <a href="https://t.me/username">Telegram: @username</a><br>
+      <a href="mailto:yourmail@mail.ru">yourmail@mail.ru</a></p>
+    </div>
+  </div>
+</footer>
+
+<a href="https://t.me/username" class="tg-float" aria-label="Написать в Telegram">
+  <svg viewBox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+</a>
+
+<script>
+const total=7;
+let step=1;
+const answers={};
+function showStep(n){
+  document.querySelectorAll('.qstep').forEach(s=>s.classList.remove('active'));
+  const el=document.querySelector('.qstep[data-step="'+n+'"]');
+  if(el)el.classList.add('active');
+  const pct=Math.min(n/total*100,100);
+  document.getElementById('qbarfill').style.width=pct+'%';
+  document.getElementById('qnav').style.display=n<8?'flex':'none';
+  window.scrollTo({top:document.querySelector('.quiz').offsetTop-100,behavior:'smooth'});
+}
+function collect(n){
+  const s=document.querySelector('.qstep[data-step="'+n+'"]');
+  if(!s)return true;
+  const checked=s.querySelectorAll('input:checked');
+  if(!checked.length){s.style.outline='1px solid var(--accent)';setTimeout(()=>s.style.outline='',800);return false;}
+  const vals=[...checked].map(i=>i.value);
+  answers['q'+n]=vals.join(', ');
+  return true;
+}
+function qnext(){
+  if(!collect(step))return;
+  if(step<8){step++;showStep(step);}
+}
+function qprev(){if(step>1){step--;showStep(step);}}
+function sendQuiz(){
+  const name=document.getElementById('qname').value.trim();
+  const phone=document.getElementById('qphone').value.trim();
+  if(!name||!phone){alert('Пожалуйста, укажите имя и контакт.');return;}
+  let msg='Новая заявка с сайта\n\n';
+  for(const k in answers)msg+=k.replace('q','Вопрос ')+': '+answers[k]+'\n';
+  msg+='\nИмя: '+name+'\nКонтакт: '+phone;
+  const c=document.getElementById('qcomment').value.trim();
+  if(c)msg+='\nКомментарий: '+c;
+  const t='https://t.me/username?text='+encodeURIComponent(msg);
+  window.open(t,'_blank');
+  const mailto='mailto:yourmail@mail.ru?subject='+encodeURIComponent('Заявка с сайта')+'&body='+encodeURIComponent(msg);
+  document.querySelector('.qresult').innerHTML='<h3>Заявка собрана! ✅</h3><p style="color:var(--muted);margin-top:12px">Открылся Telegram с готовым текстом заявки — просто нажмите «Отправить». Если мессенджер не открылся, отправьте эту же заявку на почту:</p><a class="btn" style="margin-top:16px" href="'+mailto+'">Отправить на почту</a>';
+}
+</script>
+</body>
+</html>
